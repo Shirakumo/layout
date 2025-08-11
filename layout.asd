@@ -4,9 +4,9 @@
   :author "Yukari Hafner <shinmera@tymoon.eu>"
   :maintainer "Yukari Hafner <shinmera@tymoon.eu>"
   :description "A text and glyph layouting system"
-  :homepage "https://shirakumo.github.io/layout/"
-  :bug-tracker "https://github.com/shirakumo/layout/issues"
-  :source-control (:git "https://github.com/shirakumo/layout.git")
+  :homepage "https://shirakumo.org/docs/layout/"
+  :bug-tracker "https://shirakumo.org/project/layout/issues"
+  :source-control (:git "https://shirakumo.org/project/layout.git")
   :serial T
   :components ((:file "package")
                (:file "documentation"))
@@ -21,9 +21,9 @@
   :author "Yukari Hafner <shinmera@tymoon.eu>"
   :maintainer "Yukari Hafner <shinmera@tymoon.eu>"
   :description "Tests for the layout system."
-  :homepage "https://shirakumo.github.io/layout/"
-  :bug-tracker "https://github.com/shirakumo/layout/issues"
-  :source-control (:git "https://github.com/shirakumo/layout.git")
+  :homepage "https://shirakumo.org/docs/layout/"
+  :bug-tracker "https://shirakumo.org/project/layout/issues"
+  :source-control (:git "https://shirakumo.org/project/layout.git")
   :serial T
   :components ((:file "test"))
   :depends-on (:layout :parachute)
